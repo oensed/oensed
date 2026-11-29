@@ -12,4 +12,4 @@
 </p>
 
 <h3 align="center">Currently working on:</h3>
-<p align="center">/webmaku Я ЕГО ТОЧНО ВЫПУЩУ Я КЛЯНУСЬ ТАКОГО КАК С ПРОШЛЫМИ ПРОЕКТАМИ НЕ БУДЕТ</p>
+<p align="center">/webmaku </p>
