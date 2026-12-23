@@ -10,8 +10,6 @@
     <img src="https://img.shields.io/badge/mysql-black?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
   </p>
-  <h3>Currently working on:</h3>
-  <p>idk</p>
 </div>
 
 ![snake animation](https://raw.githubusercontent.com/oensed/oensed/output/github-contribution-grid-snake-dark.svg)
