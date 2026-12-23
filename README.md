@@ -13,3 +13,5 @@
   <h3>Currently working on:</h3>
   <p>idk</p>
 </div>
+
+![snake animation](https://raw.githubusercontent.com/oensed/oensed/output/github-contribution-grid-snake-dark.svg)
