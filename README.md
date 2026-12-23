@@ -1,5 +1,5 @@
 <div align='center'>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=oensed&layout=compact&theme=github_dark&bg_color=0d1117&hide=ren'py" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=oensed&&hide_border=true&layout=compact&theme=github_dark&bg_color=0d1117&hide=ren'py" />
   <h2><b>my stack:</b></h2>
   <p>
     <img src="https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
